@@ -1,3 +1,4 @@
 Welcome
 
-![](/wiki/img/relation.png)
+[[/img/relation.png]]
+
