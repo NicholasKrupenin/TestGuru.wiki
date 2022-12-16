@@ -1,4 +1,4 @@
 Welcome
 
-[[/img/relation.png]]
+[[/img/relation_1.png]]
 
